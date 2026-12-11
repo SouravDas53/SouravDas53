@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Key career metrics">
+<g transform="translate(0 0)"><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2000;1" dur="0.75s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0" keyTimes="0;0.2000;1" dur="0.75s" begin="0s" fill="freeze"/>
+  <rect width="226" height="150" rx="16" fill="#0b1220" stroke="#00e5a8" stroke-opacity="0.45"/>
+  <rect x="24" y="18" width="34" height="4" rx="2" fill="#00e5a8"/>
+  <text x="24" y="74" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#00e5a8">10+</text>
+  <text x="24" y="102" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Years in cybersecurity</text>
+  <text x="24" y="124" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94a3b8">architecture · AppSec · SOC</text>
+  <circle cx="202" cy="26" r="4" fill="#00e5a8"><animate attributeName="fill-opacity" values="1;0.2;1" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+</g></g>
+<g transform="translate(258 0)"><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3548;1" dur="0.93s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0" keyTimes="0;0.3548;1" dur="0.93s" begin="0s" fill="freeze"/>
+  <rect width="226" height="150" rx="16" fill="#0b1220" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <rect x="24" y="18" width="34" height="4" rx="2" fill="#3b82f6"/>
+  <text x="24" y="74" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#3b82f6">3 mo</text>
+  <text x="24" y="102" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Faster SOC go-live</text>
+  <text x="24" y="124" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94a3b8">QRadar &amp; Splunk build-outs</text>
+  <circle cx="202" cy="26" r="4" fill="#3b82f6"><animate attributeName="fill-opacity" values="1;0.2;1" dur="2.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+</g></g>
+<g transform="translate(516 0)"><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4595;1" dur="1.11s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0" keyTimes="0;0.4595;1" dur="1.11s" begin="0s" fill="freeze"/>
+  <rect width="226" height="150" rx="16" fill="#0b1220" stroke="#a78bfa" stroke-opacity="0.45"/>
+  <rect x="24" y="18" width="34" height="4" rx="2" fill="#a78bfa"/>
+  <text x="24" y="74" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#a78bfa">CVE</text>
+  <text x="24" y="102" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Vulnerabilities reported</text>
+  <text x="24" y="124" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94a3b8">recognized via MITRE CVE</text>
+  <circle cx="202" cy="26" r="4" fill="#a78bfa"><animate attributeName="fill-opacity" values="1;0.2;1" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+</g></g>
+<g transform="translate(774 0)"><g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5349;1" dur="1.29s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0" keyTimes="0;0.5349;1" dur="1.29s" begin="0s" fill="freeze"/>
+  <rect width="226" height="150" rx="16" fill="#0b1220" stroke="#f97316" stroke-opacity="0.45"/>
+  <rect x="24" y="18" width="34" height="4" rx="2" fill="#f97316"/>
+  <text x="24" y="74" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f97316">CERT-In</text>
+  <text x="24" y="102" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Audits qualified</text>
+  <text x="24" y="124" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94a3b8">CERT-In-empanelled audits</text>
+  <circle cx="202" cy="26" r="4" fill="#f97316"><animate attributeName="fill-opacity" values="1;0.2;1" dur="2.4s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+</g></g>
+</svg>
