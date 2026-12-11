@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="Authorized testing only. Responsible disclosure.">
+<defs>
+<linearGradient id="ecg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00e5a8" stop-opacity="0.2"/><stop offset="0.5" stop-color="#00e5a8"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0.4"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1000" height="120" rx="16" fill="#0b1220" stroke="#1e293b"/>
+<path d="M0 52 L70 52 L80 44 L90 52 L120 52 L128 56 L140 12 L152 86 L160 52 L190 52 L202 42 L214 52 L250 52 L320 52 L330 44 L340 52 L370 52 L378 56 L390 12 L402 86 L410 52 L440 52 L452 42 L464 52 L500 52 L570 52 L580 44 L590 52 L620 52 L628 56 L640 12 L652 86 L660 52 L690 52 L702 42 L714 52 L750 52 L820 52 L830 44 L840 52 L870 52 L878 56 L890 12 L902 86 L910 52 L940 52 L952 42 L964 52 L1000 52" fill="none" stroke="url(#ecg)" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)" stroke-dasharray="1600" stroke-dashoffset="0">
+  <animate attributeName="stroke-dashoffset" values="1600;0;0" keyTimes="0;0.6;1" dur="6s" repeatCount="indefinite"/>
+</path>
+<text x="500" y="106" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#94a3b8">AUTHORIZED TESTING ONLY  ·  RESPONSIBLE DISCLOSURE  ·  STAY CURIOUS, STAY SECURE</text>
+</svg>
